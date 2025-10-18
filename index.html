@@ -1,0 +1,52 @@
+<!-- Anchal Sharma -->
+ <!-- C0942400 -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" 
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+        integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="    
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+</head>
+
+<body>
+    <div class="div-body">
+        <div>
+            <h1 style="text-align: center; color: navy;">To-Do List</h1>
+        </div>
+        <div class="div2">
+            <div class="search-box">
+                <input type="text-box" onkeydown="if(window.event.keyCode == 13) addItem400()" id="text"
+                    style="border:3px solid blue;" placeholder="Enter a new task">
+            </div>
+            <div class="div-btn"><button class="btn" style="padding: 2px; font-size: 1em; width: 100%;"
+                    onclick="addItem400()">Add Task</button></div>
+        </div>
+
+        <div id="list"></div>
+        <div id="div3"></div>
+
+        <!-- <div ><i class="fa-solid fa-pen-to-square edit"></i></div> -->
+
+        <div class="removebtn"><button onclick="clearItems400()" style="outline: none;">
+            Clear items</button></div>
+        <br>
+        <ul id="displayList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
